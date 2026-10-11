@@ -1,5 +1,5 @@
 ## Hi there 👋
-I am Orkhan, a senior agricultural economist/data analyst/quantitative researcher. 
+I am Orkhan, a senior agricultural economist and data scientist. 
 
 - I have 9 years of experience in building and validating econometric models on large-scale datasets to support evidence-based decision-making.
 - Lead quantitative research and data analytics activities for rural and agricultural development economics projects, transforming complex datasets into evidence-based insights.
