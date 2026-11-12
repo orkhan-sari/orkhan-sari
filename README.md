@@ -18,9 +18,9 @@ I am Orkhan, a senior agricultural economist and data scientist.
 
 ## 📌 Featured Projects
 
-- 🏆 [Poverty Prediction Challenge (World Bank / DrivenData)](https://github.com/orkhan-sari/poverty_prediction.git) - Benchmarked ML algorithms to predict household per capita expenditure, using data from the World Bank's 2025–26 global poverty prediction competition (1,300+ participants).
-   - **Tools:** `R` (`tidyverse` · `tidymodels` · `xgboost` · `ranger`)
-   - **Skills demonstrated:** predictive modeling, model benchmarking, cross-validation
+- 🏆 [Poverty Prediction Challenge (World Bank / DrivenData)](https://github.com/orkhan-sari/poverty-prediction.git) - Benchmarked ML algorithms to predict household per capita expenditure, using data from the World Bank's 2025–26 global poverty prediction competition (1,300+ participants).
+   - **Tools:** `Python` (`pandas`, `scikit-learn`, `xgboost`)
+   - **Skills demonstrated:** predictive modeling, model benchmarking, cross-validation, stratified sampling
      
 - 🛒 [Dunnhumby Retail Analytics](https://github.com/orkhan-sari/Retail_analytics.git) - An end-to-end analytics project exploring customer purchasing behavior and retail performance using transactional grocery data.
    -  **Tools:** `SQL Server` · `T-SQL`, `Power BI`
